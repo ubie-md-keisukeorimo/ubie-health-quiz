@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "Q001",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "ごはんのまえにすることはどれ？",
+    "choices": [
+      "てあらい",
+      "はしる",
+      "ねる"
+    ],
+    "answer_index": 0,
+    "explain": "てをきれいにすると ばいきんがへるよ。",
+    "correct_comment": "やったね！てあらいは だいじだよ！",
+    "wrong_comment": "おしい！ごはんのまえは てあらいだよ！",
+    "difficulty": "easy",
+    "mistake_tip": "てあらいでばいきんがへるよ。"
+  },
+  {
+    "id": "Q002",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "よるに ねるときは どうする？",
+    "choices": [
+      "はやめにねる",
+      "あさまでおきる",
+      "いつでもいい"
+    ],
+    "answer_index": 0,
+    "explain": "からだは よるに やすむと げんきになるよ。",
+    "correct_comment": "すごい！よるは はやめにねよう！",
+    "wrong_comment": "おしい！よるは はやめにねると いいよ。",
+    "difficulty": "easy",
+    "mistake_tip": "よるは はやめに ねるのが だいじ。"
+  },
+  {
+    "id": "Q003",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "たべものを たべるまえに することは？",
+    "choices": [
+      "いすにすわる",
+      "てをあらう",
+      "ジャンプする"
+    ],
+    "answer_index": 1,
+    "explain": "てをあらうと ばいきんが へるよ。",
+    "correct_comment": "ピカピカ！てあらい ばっちり！",
+    "wrong_comment": "おしい！てをあらうと いいよ。",
+    "difficulty": "easy",
+    "mistake_tip": "たべるまえはてあらい。"
+  },
+  {
+    "id": "Q004",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "くしゃみが でるときは どうする？",
+    "choices": [
+      "くちを てで かくす",
+      "だまる",
+      "おおごえをだす"
+    ],
+    "answer_index": 0,
+    "explain": "くしゃみは てや ひじで かくすと ひろがりにくいよ。",
+    "correct_comment": "いいね！くちをかくせた！",
+    "wrong_comment": "おしい！くちを かくしてね。",
+    "difficulty": "easy",
+    "mistake_tip": "くしゃみはくちをかくそう。"
+  },
+  {
+    "id": "Q005",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "からだの なかで おとは どこで きく？",
+    "choices": [
+      "みみ",
+      "て",
+      "ひざ"
+    ],
+    "answer_index": 0,
+    "explain": "みみで おとを きくよ。",
+    "correct_comment": "そう！みみで きくよ！",
+    "wrong_comment": "おしい！おとは みみで きくよ。",
+    "difficulty": "easy",
+    "mistake_tip": "おとはみみできくよ。"
+  },
+  {
+    "id": "Q006",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "てあらいで いちばん たいせつなのは どれ？",
+    "choices": [
+      "みずをながす",
+      "せっけんで こする",
+      "てをふる"
+    ],
+    "answer_index": 1,
+    "explain": "せっけんで こすると ばいきんが とれやすいよ。",
+    "correct_comment": "そのとおり！せっけんが だいじ！",
+    "wrong_comment": "おしい！せっけんで こするのが だいじ。",
+    "difficulty": "easy",
+    "mistake_tip": "水だけより、せっけんでこするのが大事。"
+  },
+  {
+    "id": "Q007",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "よくねると どんな いいことがある？",
+    "choices": [
+      "つかれが とれる",
+      "おなかが へる",
+      "はしるのが へたになる"
+    ],
+    "answer_index": 0,
+    "explain": "ねむると からだと あたまが げんきになるよ。",
+    "correct_comment": "いいね！ねむると げんき！",
+    "wrong_comment": "おしい！よくねると つかれが とれるよ。",
+    "difficulty": "easy",
+    "mistake_tip": "ねるとつかれがとれて、つぎのひがげんき。"
+  },
+  {
+    "id": "Q008",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "あさごはんを たべると どうなる？",
+    "choices": [
+      "あたまが はたらきやすい",
+      "ねむくなる",
+      "つかれやすい"
+    ],
+    "answer_index": 0,
+    "explain": "あさごはんは からだの えねるぎーだよ。",
+    "correct_comment": "すごい！あさごはん だいじ！",
+    "wrong_comment": "おしい！あさごはんで あたまが はたらくよ。",
+    "difficulty": "easy",
+    "mistake_tip": "あさごはんはからだのえねるぎー。"
+  },
+  {
+    "id": "Q009",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "かぜを ひきやすくなるのは どれ？",
+    "choices": [
+      "てあらいを しない",
+      "よくねる",
+      "やさいをたべる"
+    ],
+    "answer_index": 0,
+    "explain": "てあらいを しないと ばいきんが つきやすいよ。",
+    "correct_comment": "そのとおり！てあらい たいせつ！",
+    "wrong_comment": "おしい！てあらいを しないと かぜをひきやすいよ。",
+    "difficulty": "normal",
+    "mistake_tip": "てあらいをしないとばいきんがつきやすい。"
+  },
+  {
+    "id": "Q010",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "せきが でるとき まわりの ひとに やさしいのは？",
+    "choices": [
+      "てや ひじで かくす",
+      "てを ふる",
+      "むきを かえるだけ"
+    ],
+    "answer_index": 0,
+    "explain": "くちを かくすと ひろがりにくいよ。",
+    "correct_comment": "えらい！やさしい せきエチケット！",
+    "wrong_comment": "おしい！てや ひじで くちを かくそう。",
+    "difficulty": "normal",
+    "mistake_tip": "むきをかえるだけより、くちをかくすのがだいじ。"
+  },
+  {
+    "id": "Q011",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "しんぞうの はたらきは どれ？",
+    "choices": [
+      "ちを からだに おくる",
+      "たべものを けす",
+      "みずを つくる"
+    ],
+    "answer_index": 0,
+    "explain": "しんぞうは ちを おくる ぽんぷだよ。",
+    "correct_comment": "すばらしい！しんぞうは ぽんぷ！",
+    "wrong_comment": "おしい！しんぞうは ちを おくるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "しんぞうはちをおくるぽんぷ。"
+  },
+  {
+    "id": "Q012",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "は は なんのために ある？",
+    "choices": [
+      "たべものを かむ",
+      "はしるため",
+      "みるため"
+    ],
+    "answer_index": 0,
+    "explain": "よくかむと たべものが たべやすくなるよ。",
+    "correct_comment": "いいね！はは かむため！",
+    "wrong_comment": "おしい！はは たべものを かむため。",
+    "difficulty": "easy",
+    "mistake_tip": "ははたべものをかむため。"
+  },
+  {
+    "id": "Q013",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "手洗いで指の間をよく洗う理由は？",
+    "choices": [
+      "汚れが残りやすいから",
+      "皮ふがうすくて乾きやすいから",
+      "水が当たりにくくて冷えるから"
+    ],
+    "answer_index": 0,
+    "explain": "指の間はこすりにくく、汚れが残りやすい場所だよ。",
+    "correct_comment": "正解！指の間は汚れが残りやすい！",
+    "wrong_comment": "惜しい！指の間は汚れが残りやすいんだ。",
+    "difficulty": "normal",
+    "mistake_tip": "ほかの理由より、指の間は汚れが残りやすい点が重要。"
+  },
+  {
+    "id": "Q014",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "睡眠が不足すると起こりやすいのは？",
+    "choices": [
+      "集中しづらくなる",
+      "一時的に眠くならない",
+      "体がすぐ温まる"
+    ],
+    "answer_index": 0,
+    "explain": "睡眠不足だと脳が休めず、集中力が落ちやすいよ。",
+    "correct_comment": "そのとおり！集中力が落ちやすい。",
+    "wrong_comment": "惜しい！睡眠不足は集中しづらくなるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "眠くならないと感じても、集中力は落ちやすい。"
+  },
+  {
+    "id": "Q015",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "栄養バランスがよい食事の例はどれ？",
+    "choices": [
+      "主食・主菜・副菜がそろう",
+      "主食と副菜だけ",
+      "主菜と汁物だけ"
+    ],
+    "answer_index": 0,
+    "explain": "主食・主菜・副菜がそろうと、栄養がかたよりにくいよ。",
+    "correct_comment": "いいね！バランスが大事！",
+    "wrong_comment": "惜しい！主食・主菜・副菜がそろうのが良いよ。",
+    "difficulty": "normal",
+    "mistake_tip": "主食・主菜・副菜がそろうと栄養がかたよりにくい。"
+  },
+  {
+    "id": "Q016",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "インフルエンザの予防で大切なのは？",
+    "choices": [
+      "手洗い・うがいをする",
+      "体を冷やさないようにする",
+      "睡眠をとって体力を保つ"
+    ],
+    "answer_index": 0,
+    "explain": "手洗い・うがいはウイルスを減らす直接的な予防になるよ。",
+    "correct_comment": "正解！予防の基本だね。",
+    "wrong_comment": "惜しい！手洗い・うがいが大切。",
+    "difficulty": "normal",
+    "mistake_tip": "体を冷やさない・睡眠も大事だが、直接予防は手洗い・うがい。"
+  },
+  {
+    "id": "Q017",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "せきエチケットで正しいのは？",
+    "choices": [
+      "口と鼻をおおう",
+      "口だけをおおう",
+      "鼻だけをおおう"
+    ],
+    "answer_index": 0,
+    "explain": "口と鼻の両方をおおうと、ひろがりにくいよ。",
+    "correct_comment": "そのとおり！思いやりだね。",
+    "wrong_comment": "惜しい！口と鼻をおおうのが正解。",
+    "difficulty": "easy",
+    "mistake_tip": "口だけ・鼻だけでは広がりやすい。"
+  },
+  {
+    "id": "Q018",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "体調がわるいときに大切なのは？",
+    "choices": [
+      "休んで体を回復させる",
+      "軽く体を動かして血流をよくする",
+      "食事をぬいて体を休める"
+    ],
+    "answer_index": 0,
+    "explain": "休むことで体の回復が進むよ。",
+    "correct_comment": "正解！休養はとても大切。",
+    "wrong_comment": "惜しい！体調がわるいときは休もう。",
+    "difficulty": "normal",
+    "mistake_tip": "軽い運動や食事をぬくより、休養が回復に有効。"
+  },
+  {
+    "id": "Q019",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "肺(はい)のはたらきはどれ？",
+    "choices": [
+      "空気から酸素をとり入れる",
+      "血を全身に送る",
+      "食べ物を消化する"
+    ],
+    "answer_index": 0,
+    "explain": "肺で酸素をとり入れて、体に送るよ。",
+    "correct_comment": "正解！肺(はい)は呼吸の中心。",
+    "wrong_comment": "惜しい！肺(はい)は酸素をとり入れるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "血を送るのは心臓で、消化は胃のはたらき。"
+  },
+  {
+    "id": "Q020",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "胃(い)のはたらきはどれ？",
+    "choices": [
+      "食べ物を消化する",
+      "食べ物を血に変える",
+      "食べ物を歯で細かくする"
+    ],
+    "answer_index": 0,
+    "explain": "胃は食べ物を消化する場所だよ。",
+    "correct_comment": "そのとおり！胃(い)は消化のはたらき。",
+    "wrong_comment": "惜しい！胃(い)は食べ物を消化するよ。",
+    "difficulty": "easy",
+    "mistake_tip": "胃は消化が役目。"
+  },
+  {
+    "id": "Q021",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "おやつのまえにすることは どれ？",
+    "choices": [
+      "てをあらう",
+      "ねる",
+      "うたう"
+    ],
+    "answer_index": 0,
+    "explain": "てをあらうと ばいきんが へるよ。",
+    "correct_comment": "やったね！てあらい ばっちり！",
+    "wrong_comment": "おしい！おやつのまえは てあらいだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "おやつのまえもてあらい。"
+  },
+  {
+    "id": "Q022",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "はは どんな つかいかた？",
+    "choices": [
+      "よくかむ",
+      "おおごえで うたう",
+      "ねる"
+    ],
+    "answer_index": 0,
+    "explain": "はで よくかむと たべものが たべやすいよ。",
+    "correct_comment": "いいね！はで よくかむよ！",
+    "wrong_comment": "おしい！はは よくかむためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "はでよくかむとたべやすい。"
+  },
+  {
+    "id": "Q023",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "あさおきたら することは？",
+    "choices": [
+      "かおをあらう",
+      "ゆめをみる",
+      "ねる"
+    ],
+    "answer_index": 0,
+    "explain": "かおをあらうと すっきりするよ。",
+    "correct_comment": "すっきり！いいね！",
+    "wrong_comment": "おしい！あさは かおをあらおう。",
+    "difficulty": "easy",
+    "mistake_tip": "あさはかおをあらうとすっきり。"
+  },
+  {
+    "id": "Q024",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "せきがでるとき どうする？",
+    "choices": [
+      "くちをかくす",
+      "うたう",
+      "はしる"
+    ],
+    "answer_index": 0,
+    "explain": "くちをかくすと ひろがりにくいよ。",
+    "correct_comment": "えらい！くちをかくせた！",
+    "wrong_comment": "おしい！くちを かくしてね。",
+    "difficulty": "easy",
+    "mistake_tip": "せきはくちをかくそう。"
+  },
+  {
+    "id": "Q025",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "からだが だるいとき どうする？",
+    "choices": [
+      "やすむ",
+      "はしる",
+      "とびはねる"
+    ],
+    "answer_index": 0,
+    "explain": "やすむと からだが げんきになるよ。",
+    "correct_comment": "そう！やすむのが だいじ！",
+    "wrong_comment": "おしい！からだが だるいときは やすもう。",
+    "difficulty": "easy",
+    "mistake_tip": "だるいときはやすもう。"
+  },
+  {
+    "id": "Q026",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "ねつがあるとき するのは どれ？",
+    "choices": [
+      "みずをのむ",
+      "おおごえをだす",
+      "はしる"
+    ],
+    "answer_index": 0,
+    "explain": "みずをのむと からだが らくになるよ。",
+    "correct_comment": "いいね！みずをのもう！",
+    "wrong_comment": "おしい！ねつのときは みずをのもう。",
+    "difficulty": "easy",
+    "mistake_tip": "ねつのときはみずをのもう。"
+  },
+  {
+    "id": "Q027",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "たべものは どこへ はいる？",
+    "choices": [
+      "くち",
+      "みみ",
+      "ひじ"
+    ],
+    "answer_index": 0,
+    "explain": "くちから たべものが はいるよ。",
+    "correct_comment": "そのとおり！くちだよ！",
+    "wrong_comment": "おしい！たべものは くちから はいるよ。",
+    "difficulty": "easy",
+    "mistake_tip": "たべものはくちからはいる。"
+  },
+  {
+    "id": "Q028",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "あしは なにをする？",
+    "choices": [
+      "あるく",
+      "きく",
+      "たべる"
+    ],
+    "answer_index": 0,
+    "explain": "あしで あるいたり はしったり するよ。",
+    "correct_comment": "いいね！あしは あるくよ！",
+    "wrong_comment": "おしい！あしは あるくためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "あしであるいたりはしる。"
+  },
+  {
+    "id": "Q029",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "めは なにをする？",
+    "choices": [
+      "みる",
+      "たべる",
+      "きく"
+    ],
+    "answer_index": 0,
+    "explain": "めで みるよ。",
+    "correct_comment": "そう！めで みるよ！",
+    "wrong_comment": "おしい！めは みるためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "めでみるよ。"
+  },
+  {
+    "id": "Q030",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "てあらいのあとに することは？",
+    "choices": [
+      "きれいに ふく",
+      "すぐ ねる",
+      "どろで あそぶ"
+    ],
+    "answer_index": 0,
+    "explain": "ぬれたままだと ばいきんが つきやすいよ。",
+    "correct_comment": "そのとおり！きれいに ふこう！",
+    "wrong_comment": "おしい！ては きれいに ふこう。",
+    "difficulty": "easy",
+    "mistake_tip": "ぬれたてはきれいにふこう。"
+  },
+  {
+    "id": "Q031",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "よるふかしをすると どうなる？",
+    "choices": [
+      "つぎのひ ねむくなる",
+      "からだが つよくなる",
+      "おなかが へらない"
+    ],
+    "answer_index": 0,
+    "explain": "ねむれないと つぎのひ つかれやすいよ。",
+    "correct_comment": "いいね！よるは はやめにねよう。",
+    "wrong_comment": "おしい！よるふかしは つぎのひ ねむくなるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "よるふかしはつぎのひねむくなりやすい。"
+  },
+  {
+    "id": "Q032",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "みずを のむと いいのは いつ？",
+    "choices": [
+      "うんどうのあと",
+      "ねているとき",
+      "がめんをみるとき"
+    ],
+    "answer_index": 0,
+    "explain": "うんどうのあとには みずを のむと げんきになるよ。",
+    "correct_comment": "そのとおり！うんどうのあとは みずだよ。",
+    "wrong_comment": "おしい！うんどうのあとに みずを のもう。",
+    "difficulty": "easy",
+    "mistake_tip": "うんどうのあとにみずをのむとげんき。"
+  },
+  {
+    "id": "Q033",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "かぜを ふせぐのは どれ？",
+    "choices": [
+      "てあらい",
+      "よるふかし",
+      "あまいものだけ"
+    ],
+    "answer_index": 0,
+    "explain": "てあらいで ばいきんを へらせるよ。",
+    "correct_comment": "いいね！てあらいが だいじ！",
+    "wrong_comment": "おしい！てあらいが かぜを ふせぐよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てあらいでかぜをふせぐ。"
+  },
+  {
+    "id": "Q034",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "せきが でるとき つぎのうち ただしいのは？",
+    "choices": [
+      "てや ひじで かくす",
+      "ひとに むける",
+      "おおごえで はなす"
+    ],
+    "answer_index": 0,
+    "explain": "くちを かくすと ひろがりにくいよ。",
+    "correct_comment": "そのとおり！せきは かくそう。",
+    "wrong_comment": "おしい！せきは かくすのが だいじ。",
+    "difficulty": "normal",
+    "mistake_tip": "せきはくちをかくすのがたいせつ。"
+  },
+  {
+    "id": "Q035",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "ねつが あるときに たいせつなのは？",
+    "choices": [
+      "やすむ",
+      "むりに あそぶ",
+      "うすぎで そとへ"
+    ],
+    "answer_index": 0,
+    "explain": "やすむと からだが なおりやすいよ。",
+    "correct_comment": "いいね！やすむのが だいじ！",
+    "wrong_comment": "おしい！ねつのときは やすもう。",
+    "difficulty": "easy",
+    "mistake_tip": "ねつのときはやすむのがだいじ。"
+  },
+  {
+    "id": "Q036",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "あたまは どんな はたらき？",
+    "choices": [
+      "かんがえる",
+      "たべる",
+      "はしる"
+    ],
+    "answer_index": 0,
+    "explain": "あたまで いろいろ かんがえるよ。",
+    "correct_comment": "そう！あたまは かんがえるよ。",
+    "wrong_comment": "おしい！あたまは かんがえるためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "あたまでかんがえるよ。"
+  },
+  {
+    "id": "Q037",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "おなかは なにを する？",
+    "choices": [
+      "たべものを しょりする",
+      "みる",
+      "きく"
+    ],
+    "answer_index": 0,
+    "explain": "おなかで たべものを しょりするよ。",
+    "correct_comment": "いいね！おなかは しょりするよ。",
+    "wrong_comment": "おしい！おなかは たべものを しょりするよ。",
+    "difficulty": "easy",
+    "mistake_tip": "おなかでたべものをしょりするよ。"
+  },
+  {
+    "id": "Q038",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "ほねの たいせつな はたらきは？",
+    "choices": [
+      "からだを ささえる",
+      "たべものを けす",
+      "みずをつくる"
+    ],
+    "answer_index": 0,
+    "explain": "ほねが あると からだが たてるよ。",
+    "correct_comment": "そのとおり！ほねは ささえるよ。",
+    "wrong_comment": "おしい！ほねは からだを ささえるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "ほねがあるとからだをささえられる。"
+  },
+  {
+    "id": "Q039",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "食事の前に手洗いをする理由は？",
+    "choices": [
+      "病気のもとをへらすため",
+      "手の温度を上げるため",
+      "食欲を出すため"
+    ],
+    "answer_index": 0,
+    "explain": "手の汚れを落とすと、病気のもとがへるよ。",
+    "correct_comment": "正解！手洗いで予防につながる。",
+    "wrong_comment": "惜しい！手洗いは病気のもとをへらすためだよ。",
+    "difficulty": "normal",
+    "mistake_tip": "手洗いは病気のもとを減らす直接的な方法。"
+  },
+  {
+    "id": "Q040",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "睡眠(すいみん)が十分だと良いのは？",
+    "choices": [
+      "集中しやすい",
+      "体温が安定しやすい",
+      "すぐにおなかがすく"
+    ],
+    "answer_index": 0,
+    "explain": "よく寝ると頭がすっきりして集中しやすいよ。",
+    "correct_comment": "そのとおり！集中力が上がる。",
+    "wrong_comment": "惜しい！十分な睡眠で集中しやすいよ。",
+    "difficulty": "normal",
+    "mistake_tip": "体温の安定もあるが、学びでは集中しやすい点を重視。"
+  },
+  {
+    "id": "Q041",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "水分補給(すいぶんほきゅう)が大切なのは？",
+    "choices": [
+      "体の調子を保つため",
+      "体を冷やすため",
+      "おなかをへらすため"
+    ],
+    "answer_index": 0,
+    "explain": "水分が足りないと体がつかれやすくなるよ。",
+    "correct_comment": "正解！水分補給は大切。",
+    "wrong_comment": "惜しい！水分補給は体の調子を保つためだよ。",
+    "difficulty": "normal",
+    "mistake_tip": "体を冷やすためではなく、体の調子を保つため。"
+  },
+  {
+    "id": "Q042",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "かぜをひいたときに大切なのはどれ？",
+    "choices": [
+      "休養をとる",
+      "短い運動で汗をかく",
+      "食事をぬく"
+    ],
+    "answer_index": 0,
+    "explain": "休むことで体が回復しやすくなるよ。",
+    "correct_comment": "そのとおり！休養がいちばん。",
+    "wrong_comment": "惜しい！かぜのときは休養が大切。",
+    "difficulty": "normal",
+    "mistake_tip": "汗をかくより休養が回復に有効。"
+  },
+  {
+    "id": "Q043",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "くしゃみやせきが出るときに正しいのは？",
+    "choices": [
+      "口と鼻をおおう",
+      "口だけをおおう",
+      "鼻だけをおおう"
+    ],
+    "answer_index": 0,
+    "explain": "口と鼻の両方をおおうと、ひろがりにくいよ。",
+    "correct_comment": "正解！せきエチケットだね。",
+    "wrong_comment": "惜しい！口と鼻をおおうのが正解。",
+    "difficulty": "easy",
+    "mistake_tip": "口と鼻の両方をおおうのが正しい。"
+  },
+  {
+    "id": "Q044",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "病気のもと(ウイルス)を体に入れないためにできることは？",
+    "choices": [
+      "手洗いをする",
+      "夜ふかしをしない",
+      "朝ごはんを食べる"
+    ],
+    "answer_index": 0,
+    "explain": "手洗いは病気のもとを減らす直接的な方法だよ。",
+    "correct_comment": "そのとおり！手洗いは予防の基本。",
+    "wrong_comment": "惜しい！手洗いで病気のもとを減らせるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "生活習慣も大切だが、直接的に防ぐのは手洗い。"
+  },
+  {
+    "id": "Q045",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "胃(い)はどんなはたらきをする？",
+    "choices": [
+      "食べ物を消化する",
+      "栄養を全身に運ぶ",
+      "酸素を取り入れる"
+    ],
+    "answer_index": 0,
+    "explain": "胃は食べ物を小さくして消化を助けるよ。",
+    "correct_comment": "正解！胃は消化の場所。",
+    "wrong_comment": "惜しい！胃は食べ物を消化するよ。",
+    "difficulty": "easy",
+    "mistake_tip": "酸素は肺、栄養を運ぶのは血液。"
+  },
+  {
+    "id": "Q046",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "脳(のう)のはたらきとして正しいのは？",
+    "choices": [
+      "考えたり体を動かす指令を出す",
+      "血を全身に送る",
+      "食べ物を消化する"
+    ],
+    "answer_index": 0,
+    "explain": "脳は体の司令(しれい)塔だよ。",
+    "correct_comment": "そのとおり！脳は司令塔。",
+    "wrong_comment": "惜しい！脳は体の司令塔だよ。",
+    "difficulty": "normal",
+    "mistake_tip": "血を送るのは心臓、消化は胃。"
+  },
+  {
+    "id": "Q047",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "骨(ほね)があるとできることは？",
+    "choices": [
+      "体をささえて動ける",
+      "音を聞き分けられる",
+      "味がわかる"
+    ],
+    "answer_index": 0,
+    "explain": "骨があるから体を支えて動けるよ。",
+    "correct_comment": "正解！骨は体を支える。",
+    "wrong_comment": "惜しい！骨は体を支えるため。",
+    "difficulty": "normal",
+    "mistake_tip": "音や味は感覚器の役割。"
+  },
+  {
+    "id": "Q048",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "よくかんで食べると良いことは？",
+    "choices": [
+      "消化を助ける",
+      "すぐに満腹になる",
+      "食欲がなくなる"
+    ],
+    "answer_index": 0,
+    "explain": "よくかむと胃の負担が少なくなるよ。",
+    "correct_comment": "いいね！消化を助けるんだ。",
+    "wrong_comment": "惜しい！よくかむと消化を助けるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "満腹感よりも、消化を助ける点がポイント。"
+  },
+  {
+    "id": "Q049",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "やさいを たべると いいのは なぜ？",
+    "choices": [
+      "からだの ちからに なる",
+      "ねむくなる",
+      "のどが いたくなる"
+    ],
+    "answer_index": 0,
+    "explain": "やさいは からだの ちからに なるよ。",
+    "correct_comment": "そのとおり！やさいは ちからになるよ。",
+    "wrong_comment": "おしい！やさいは からだの ちからだよ。",
+    "difficulty": "normal",
+    "mistake_tip": "やさいはからだのちからになる。"
+  },
+  {
+    "id": "Q050",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "はなみずが でるとき たいせつなのは？",
+    "choices": [
+      "てあらいを する",
+      "つめを のばす",
+      "よるふかし"
+    ],
+    "answer_index": 0,
+    "explain": "てあらいで ばいきんを へらせるよ。",
+    "correct_comment": "いいね！てあらいが だいじ！",
+    "wrong_comment": "おしい！てあらいが たいせつだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てあらいでばいきんをへらせる。"
+  },
+  {
+    "id": "Q051",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "あさごはんは たべたほうがいい？",
+    "choices": [
+      "たべる",
+      "たべない",
+      "いつでもいい"
+    ],
+    "answer_index": 0,
+    "explain": "あさごはんで げんきが でるよ。",
+    "correct_comment": "そう！あさごはん だいじ！",
+    "wrong_comment": "おしい！あさごはんは たべよう。",
+    "difficulty": "easy",
+    "mistake_tip": "あさごはんでげんきになる。"
+  },
+  {
+    "id": "Q052",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "ごはんのあとに するのは？",
+    "choices": [
+      "はみがき",
+      "はしる",
+      "ねる"
+    ],
+    "answer_index": 0,
+    "explain": "はみがきで むしばを へらせるよ。",
+    "correct_comment": "いいね！はみがき ばっちり！",
+    "wrong_comment": "おしい！ごはんのあと はみがきだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "ごはんのあとははみがき。"
+  },
+  {
+    "id": "Q053",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "みずを のむのは いつ？",
+    "choices": [
+      "うんどうのあと",
+      "ねているとき",
+      "おふろのなか"
+    ],
+    "answer_index": 0,
+    "explain": "うんどうのあと みずを のむと げんきになるよ。",
+    "correct_comment": "そのとおり！みずを のもう！",
+    "wrong_comment": "おしい！うんどうのあと みずを のもう。",
+    "difficulty": "easy",
+    "mistake_tip": "うんどうのあとにみずをのむ。"
+  },
+  {
+    "id": "Q054",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "くしゃみのとき どこを かくす？",
+    "choices": [
+      "くち",
+      "おなか",
+      "あし"
+    ],
+    "answer_index": 0,
+    "explain": "くちを かくすと ひろがりにくいよ。",
+    "correct_comment": "いいね！くちを かくせた！",
+    "wrong_comment": "おしい！くちを かくしてね。",
+    "difficulty": "easy",
+    "mistake_tip": "くちをかくすとひろがりにくい。"
+  },
+  {
+    "id": "Q055",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "からだが しんどいときは？",
+    "choices": [
+      "やすむ",
+      "おおごえで うたう",
+      "はしる"
+    ],
+    "answer_index": 0,
+    "explain": "やすむと からだが げんきになるよ。",
+    "correct_comment": "そう！やすむのが だいじ！",
+    "wrong_comment": "おしい！しんどいときは やすもう。",
+    "difficulty": "easy",
+    "mistake_tip": "しんどいときはやすもう。"
+  },
+  {
+    "id": "Q056",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "びょうきに ならないために するのは？",
+    "choices": [
+      "てをあらう",
+      "よるふかし",
+      "あまいものだけ"
+    ],
+    "answer_index": 0,
+    "explain": "てをあらうと ばいきんが へるよ。",
+    "correct_comment": "やったね！てあらい だいじ！",
+    "wrong_comment": "おしい！てをあらうと いいよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てあらいでばいきんがへる。"
+  },
+  {
+    "id": "Q057",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "ては なにをする？",
+    "choices": [
+      "ものを もつ",
+      "みる",
+      "きく"
+    ],
+    "answer_index": 0,
+    "explain": "てで ものを もてるよ。",
+    "correct_comment": "そう！てで もつよ！",
+    "wrong_comment": "おしい！てで ものを もつよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てでものをもつ。"
+  },
+  {
+    "id": "Q058",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "くちは なにをする？",
+    "choices": [
+      "たべる",
+      "みる",
+      "あるく"
+    ],
+    "answer_index": 0,
+    "explain": "くちで たべものを たべるよ。",
+    "correct_comment": "いいね！くちは たべるよ！",
+    "wrong_comment": "おしい！くちは たべるためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "くちでたべものをたべる。"
+  },
+  {
+    "id": "Q059",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "はなは なにをする？",
+    "choices": [
+      "においを かぐ",
+      "みる",
+      "たべる"
+    ],
+    "answer_index": 0,
+    "explain": "はなで においを かぐよ。",
+    "correct_comment": "そう！はなで かぐよ！",
+    "wrong_comment": "おしい！はなは においを かぐよ。",
+    "difficulty": "easy",
+    "mistake_tip": "はなでにおいをかぐ。"
+  },
+  {
+    "id": "Q060",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "ごはんのあとに たいせつなのは？",
+    "choices": [
+      "はみがき",
+      "すぐ ねる",
+      "どろで あそぶ"
+    ],
+    "answer_index": 0,
+    "explain": "はみがきで むしばを へらせるよ。",
+    "correct_comment": "そのとおり！はみがき たいせつ。",
+    "wrong_comment": "おしい！ごはんのあと はみがきだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "ごはんのあとははみがき。"
+  },
+  {
+    "id": "Q061",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "あさごはんを たべると どうなる？",
+    "choices": [
+      "げんきになる",
+      "ねむくなる",
+      "いたくなる"
+    ],
+    "answer_index": 0,
+    "explain": "あさごはんで げんきが でるよ。",
+    "correct_comment": "そう！あさごはん だいじ！",
+    "wrong_comment": "おしい！あさごはんで げんきになるよ。",
+    "difficulty": "easy",
+    "mistake_tip": "あさごはんはげんきのもと。"
+  },
+  {
+    "id": "Q062",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "よくかんで たべると どうなる？",
+    "choices": [
+      "おなかが らくになる",
+      "ねむくなる",
+      "はしれなくなる"
+    ],
+    "answer_index": 0,
+    "explain": "よくかむと おなかが たすかるよ。",
+    "correct_comment": "いいね！よくかんだね！",
+    "wrong_comment": "おしい！よくかむと いいよ。",
+    "difficulty": "easy",
+    "mistake_tip": "よくかむとおなかがらく。"
+  },
+  {
+    "id": "Q063",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "かぜのときに たいせつなのは？",
+    "choices": [
+      "やすむ",
+      "むりに あそぶ",
+      "よるふかし"
+    ],
+    "answer_index": 0,
+    "explain": "やすむと なおりやすいよ。",
+    "correct_comment": "いいね！やすむのが だいじ！",
+    "wrong_comment": "おしい！かぜのときは やすもう。",
+    "difficulty": "easy",
+    "mistake_tip": "かぜのときはやすもう。"
+  },
+  {
+    "id": "Q064",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "うがいを すると いいのは？",
+    "choices": [
+      "のどを きれいに できる",
+      "おなかが へる",
+      "あしが つかれる"
+    ],
+    "answer_index": 0,
+    "explain": "うがいで のどを きれいに できるよ。",
+    "correct_comment": "そのとおり！うがいは だいじ。",
+    "wrong_comment": "おしい！うがいで のどを きれいにしよう。",
+    "difficulty": "normal",
+    "mistake_tip": "うがいでのどをきれいにできる。"
+  },
+  {
+    "id": "Q065",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "てあらいは いつ すると いい？",
+    "choices": [
+      "そとから かえったとき",
+      "ねているとき",
+      "はしっているとき"
+    ],
+    "answer_index": 0,
+    "explain": "そとから かえったら てあらいだよ。",
+    "correct_comment": "いいね！かえったら てあらい。",
+    "wrong_comment": "おしい！そとから かえったとき てあらいだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "そとからかえったらてあらい。"
+  },
+  {
+    "id": "Q066",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "はなは どんな はたらき？",
+    "choices": [
+      "においを かぐ",
+      "たべる",
+      "きく"
+    ],
+    "answer_index": 0,
+    "explain": "はなで においを かぐよ。",
+    "correct_comment": "そのとおり！はなは かぐよ。",
+    "wrong_comment": "おしい！はなは においを かぐよ。",
+    "difficulty": "easy",
+    "mistake_tip": "はなでにおいをかぐ。"
+  },
+  {
+    "id": "Q067",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "みみの はたらきは？",
+    "choices": [
+      "おとを きく",
+      "たべる",
+      "あるく"
+    ],
+    "answer_index": 0,
+    "explain": "みみで おとを きくよ。",
+    "correct_comment": "いいね！みみは きくよ。",
+    "wrong_comment": "おしい！みみは おとを きくよ。",
+    "difficulty": "easy",
+    "mistake_tip": "みみでおとをきく。"
+  },
+  {
+    "id": "Q068",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "からだを うごかすのに たいせつなのは？",
+    "choices": [
+      "きんにく",
+      "かみのけ",
+      "つめ"
+    ],
+    "answer_index": 0,
+    "explain": "きんにくがあると からだが うごくよ。",
+    "correct_comment": "そのとおり！きんにくが だいじ。",
+    "wrong_comment": "おしい！きんにくが からだを うごかすよ。",
+    "difficulty": "normal",
+    "mistake_tip": "きんにくでからだをうごかす。"
+  },
+  {
+    "id": "Q069",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "朝ごはんが大切な理由として正しいのは？",
+    "choices": [
+      "体と頭のエネルギーになる",
+      "体温を急に下げる",
+      "眠気を強くする"
+    ],
+    "answer_index": 0,
+    "explain": "朝ごはんでエネルギーが入り、体も頭も動きやすくなるよ。",
+    "correct_comment": "正解！朝ごはんはエネルギー源。",
+    "wrong_comment": "惜しい！朝ごはんは体と頭のエネルギーになるよ。",
+    "difficulty": "hard",
+    "mistake_tip": "眠気を強くする・体温を下げるのではなくエネルギー補給。"
+  },
+  {
+    "id": "Q070",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "よくかんで食べると良いのは？",
+    "choices": [
+      "消化を助ける",
+      "声が小さくなる",
+      "目が悪くなる"
+    ],
+    "answer_index": 0,
+    "explain": "よくかむと胃(い)の負担が少なくなるよ。",
+    "correct_comment": "そのとおり！消化を助ける。",
+    "wrong_comment": "惜しい！よくかむと消化を助けるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "声や視力ではなく、消化の助けが主な効果。"
+  },
+  {
+    "id": "Q071",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "夜ふかしが続くと、体や勉強に起こりやすいことは？",
+    "choices": [
+      "集中しづらくなる",
+      "視力が急に上がる",
+      "足が急に速くなる"
+    ],
+    "answer_index": 0,
+    "explain": "睡眠不足だと脳が休めず、集中力が落ちやすいよ。",
+    "correct_comment": "正解！睡眠は集中力に関係する。",
+    "wrong_comment": "惜しい！夜ふかしは集中しづらくなるよ。",
+    "difficulty": "hard",
+    "mistake_tip": "集中力が落ちやすいのがポイント。"
+  },
+  {
+    "id": "Q072",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "かぜ予防(よぼう)で大切なのは？",
+    "choices": [
+      "手洗いをする",
+      "夜ふかしをしない",
+      "体を冷やさない"
+    ],
+    "answer_index": 0,
+    "explain": "手洗いで病気のもとを減らせるよ。",
+    "correct_comment": "そのとおり！てあらいは たいせつ。",
+    "wrong_comment": "おしい！てあらいが かぜを ふせぐよ。",
+    "difficulty": "easy",
+    "mistake_tip": "よるふかしより、てあらいがよぼうに直せつ。"
+  },
+  {
+    "id": "Q073",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "体調が悪いときに優先したいのは？",
+    "choices": [
+      "休養と水分をとる",
+      "軽い運動をする",
+      "食事をぬく"
+    ],
+    "answer_index": 0,
+    "explain": "休むことと水分補給で回復が進みやすいよ。",
+    "correct_comment": "正解！休養と水分が大切。",
+    "wrong_comment": "惜しい！体調が悪いときは休養と水分だよ。",
+    "difficulty": "normal",
+    "mistake_tip": "軽い運動より休養と水分補給が優先。"
+  },
+  {
+    "id": "Q074",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "せきエチケットで正しいのは？",
+    "choices": [
+      "口と鼻をおおう",
+      "口だけをおおう",
+      "鼻だけをおおう"
+    ],
+    "answer_index": 0,
+    "explain": "口と鼻の両方をおおうと広がりにくいよ。",
+    "correct_comment": "そのとおり！思いやりだね。",
+    "wrong_comment": "惜しい！口と鼻をおおうのが正解。",
+    "difficulty": "easy",
+    "mistake_tip": "口と鼻の両方をおおうのが正しい。"
+  },
+  {
+    "id": "Q075",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "心臓(しんぞう)のはたらきは？",
+    "choices": [
+      "血を全身に送る",
+      "酸素を取り入れる",
+      "食べ物を消化する"
+    ],
+    "answer_index": 0,
+    "explain": "心臓は血を送るポンプだよ。",
+    "correct_comment": "正解！心臓はポンプの役割。",
+    "wrong_comment": "惜しい！心臓は血を送るよ。",
+    "difficulty": "normal",
+    "mistake_tip": "酸素は肺、消化は胃。"
+  },
+  {
+    "id": "Q076",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "肺(はい)のはたらきとして正しいのは？",
+    "choices": [
+      "酸素を取り入れる",
+      "血をつくる",
+      "骨をつくる"
+    ],
+    "answer_index": 0,
+    "explain": "肺は呼吸で酸素を取り入れるよ。",
+    "correct_comment": "そのとおり！肺は呼吸の中心。",
+    "wrong_comment": "惜しい！肺は酸素を取り入れるよ。",
+    "difficulty": "normal",
+    "mistake_tip": "血や骨をつくる役目ではない。"
+  },
+  {
+    "id": "Q077",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "胃(い)のはたらきとして正しいのは？",
+    "choices": [
+      "食べ物を消化する",
+      "音を聞く",
+      "歩く"
+    ],
+    "answer_index": 0,
+    "explain": "胃は食べ物を小さくして消化を助けるよ。",
+    "correct_comment": "そのとおり！胃は消化の場所。",
+    "wrong_comment": "惜しい！胃は食べ物を消化するよ。",
+    "difficulty": "normal",
+    "mistake_tip": "音や歩行は別の器官の役割。"
+  },
+  {
+    "id": "Q078",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "水分が足りないと起こりやすいのは？",
+    "choices": [
+      "つかれやすくなる",
+      "集中しやすくなる",
+      "体が軽く感じる"
+    ],
+    "answer_index": 0,
+    "explain": "水分不足だと体がつかれやすいよ。",
+    "correct_comment": "正解！水分不足は疲れやすくなる。",
+    "wrong_comment": "惜しい！水分不足は疲れやすくなるよ。",
+    "difficulty": "hard",
+    "mistake_tip": "水分不足は疲れやすさにつながる。"
+  },
+  {
+    "id": "Q079",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "あさおきたら まず するのは？",
+    "choices": [
+      "かおをあらう",
+      "おかしをたべる",
+      "またねる"
+    ],
+    "answer_index": 0,
+    "explain": "かおをあらうと すっきりするよ。",
+    "correct_comment": "いいね！すっきりしたね！",
+    "wrong_comment": "おしい！あさは かおをあらおう。",
+    "difficulty": "easy",
+    "mistake_tip": "あさはかおをあらうとすっきり。"
+  },
+  {
+    "id": "Q080",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "びょうきのときに たいせつなのは？",
+    "choices": [
+      "みずを のむ",
+      "おおごえで はなす",
+      "はしる"
+    ],
+    "answer_index": 0,
+    "explain": "みずを のむと からだが らくになるよ。",
+    "correct_comment": "そのとおり！みずを のもう。",
+    "wrong_comment": "おしい！びょうきのときは みずを のもう。",
+    "difficulty": "easy",
+    "mistake_tip": "びょうきのときはみずをのむ。"
+  },
+  {
+    "id": "Q081",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "ては どんな はたらき？",
+    "choices": [
+      "ものを つかむ",
+      "みる",
+      "きく"
+    ],
+    "answer_index": 0,
+    "explain": "てで ものを つかめるよ。",
+    "correct_comment": "いいね！ては つかむよ。",
+    "wrong_comment": "おしい！ては ものを つかむよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てでものをつかむ。"
+  },
+  {
+    "id": "Q082",
+    "age_band": "4-6",
+    "theme": "hygiene_sleep_food",
+    "question": "やさいを たべると どうなる？",
+    "choices": [
+      "げんきになる",
+      "ねむくなる",
+      "おなかが いたい"
+    ],
+    "answer_index": 0,
+    "explain": "やさいは からだの ちからに なるよ。",
+    "correct_comment": "いいね！やさいで げんき！",
+    "wrong_comment": "おしい！やさいは げんきに なるよ。",
+    "difficulty": "easy",
+    "mistake_tip": "やさいはからだのちから。"
+  },
+  {
+    "id": "Q083",
+    "age_band": "4-6",
+    "theme": "illness",
+    "question": "かぜを ふせぐために するのは？",
+    "choices": [
+      "てあらい",
+      "よるふかし",
+      "あまいものだけ"
+    ],
+    "answer_index": 0,
+    "explain": "てあらいで ばいきんが へるよ。",
+    "correct_comment": "そのとおり！てあらいだよ！",
+    "wrong_comment": "おしい！てあらいが だいじだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "てあらいでばいきんがへる。"
+  },
+  {
+    "id": "Q084",
+    "age_band": "4-6",
+    "theme": "body",
+    "question": "あたまは なにをする？",
+    "choices": [
+      "かんがえる",
+      "たべる",
+      "あるく"
+    ],
+    "answer_index": 0,
+    "explain": "あたまで かんがえるよ。",
+    "correct_comment": "そう！あたまは かんがえるよ！",
+    "wrong_comment": "おしい！あたまは かんがえるためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "あたまでかんがえるよ。"
+  },
+  {
+    "id": "Q085",
+    "age_band": "10-12",
+    "theme": "hygiene_sleep_food",
+    "question": "栄養(えいよう)のバランスが良い食事はどれ？",
+    "choices": [
+      "主食・主菜・副菜がそろう",
+      "主食と主菜だけ",
+      "副菜と汁物だけ"
+    ],
+    "answer_index": 0,
+    "explain": "いろいろな栄養をとると体が元気になるよ。",
+    "correct_comment": "正解！バランスが大切。",
+    "wrong_comment": "惜しい！主食・主菜・副菜がそろうのが良いよ。",
+    "difficulty": "normal",
+    "mistake_tip": "主食・主菜・副菜がそろうと栄養がかたよりにくい。"
+  },
+  {
+    "id": "Q086",
+    "age_band": "10-12",
+    "theme": "illness",
+    "question": "インフルエンザ予防で大切なのは？",
+    "choices": [
+      "手洗い・うがい",
+      "夜ふかしをしない",
+      "運動しない"
+    ],
+    "answer_index": 0,
+    "explain": "手洗い・うがいでウイルスを減らせるよ。",
+    "correct_comment": "そのとおり！予防の基本。",
+    "wrong_comment": "惜しい！手洗い・うがいが大切だよ。",
+    "difficulty": "normal",
+    "mistake_tip": "夜ふかしをしないだけでは直接的予防にならない。"
+  },
+  {
+    "id": "Q087",
+    "age_band": "10-12",
+    "theme": "body",
+    "question": "血液(けつえき)のはたらきとして正しいのは？",
+    "choices": [
+      "酸素や栄養を全身に運ぶ",
+      "音を聞く",
+      "食べ物を消化する"
+    ],
+    "answer_index": 0,
+    "explain": "血液は酸素や栄養を体のすみずみまで運ぶよ。",
+    "correct_comment": "正解！血液は運び屋。",
+    "wrong_comment": "惜しい！血液は酸素や栄養を運ぶよ。",
+    "difficulty": "hard",
+    "mistake_tip": "音や消化は別の仕組み。"
+  },
+  {
+    "id": "Q088",
+    "age_band": "7-9",
+    "theme": "hygiene_sleep_food",
+    "question": "ねむいとき どうすると いい？",
+    "choices": [
+      "はやめに ねる",
+      "ずっと あそぶ",
+      "あまいものだけ"
+    ],
+    "answer_index": 0,
+    "explain": "はやめに ねると げんきになるよ。",
+    "correct_comment": "いいね！はやめに ねよう。",
+    "wrong_comment": "おしい！ねむいときは ねよう。",
+    "difficulty": "easy",
+    "mistake_tip": "ねむいときははやめにねよう。"
+  },
+  {
+    "id": "Q089",
+    "age_band": "7-9",
+    "theme": "illness",
+    "question": "かぜを ひかないために できることは？",
+    "choices": [
+      "てあらいを する",
+      "よるふかし",
+      "あまいものだけ"
+    ],
+    "answer_index": 0,
+    "explain": "てあらいで ばいきんを へらせるよ。",
+    "correct_comment": "そのとおり！てあらい たいせつ。",
+    "wrong_comment": "おしい！てあらいが かぜを ふせぐよ。",
+    "difficulty": "easy",
+    "mistake_tip": "かぜよぼうはてあらい。"
+  },
+  {
+    "id": "Q090",
+    "age_band": "7-9",
+    "theme": "body",
+    "question": "めの はたらきは？",
+    "choices": [
+      "みる",
+      "きく",
+      "たべる"
+    ],
+    "answer_index": 0,
+    "explain": "めで まわりを みるよ。",
+    "correct_comment": "いいね！めは みるよ。",
+    "wrong_comment": "おしい！めは みるためだよ。",
+    "difficulty": "easy",
+    "mistake_tip": "めでまわりをみる。"
+  }
+]
