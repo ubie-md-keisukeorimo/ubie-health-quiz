@@ -168,12 +168,13 @@ export default function App() {
         ? "wrong"
         : "idle"
       : "idle";
+  const yubiSrc = `${import.meta.env.BASE_URL}yubi.png`;
 
   return (
     <div className="app">
       <header className="header">
         <h1 className="title">ユビーと けんこうクイズ！</h1>
-        <img className={`yubi yubi--${yubiMood}`} src="/yubi.png" alt="ユビー" />
+        <img className={`yubi yubi--${yubiMood}`} src={yubiSrc} alt="ユビー" />
       </header>
 
       {state.screen === "home" && (
@@ -280,7 +281,7 @@ export default function App() {
               <div className="reaction-wrap">
                 <img
                   className={`yubi yubi--small yubi--${state.answerState}`}
-                  src="/yubi.png"
+                  src={yubiSrc}
                   alt="ユビーのリアクション"
                 />
                 <YubiReaction
